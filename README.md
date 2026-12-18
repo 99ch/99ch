@@ -34,16 +34,16 @@ If you have a project, some advice, or just want to connect, feel free to reach 
   <tr>
     <td align="center" width="116">
       <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=py" alt="icon" width="65" height="65" />
       </a>
       <br>Python
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="65" height="65" alt="cpp" />
+        <img src="https://skillicons.dev/icons?i=cpp" width="65" height="65" alt="cpp" />
       <br>C++
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=django" alt="icon" width="65" height="65" />
       <br>Django
     <td align="center" width="116">
         <img src="https://skillicons.dev/icons?i=tensorflow" width="65" height="65" alt="tensorflow" />
@@ -51,7 +51,7 @@ If you have a project, some advice, or just want to connect, feel free to reach 
     </td>
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="nginx" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=nginx" alt="nginx" width="65" height="65" />
       <br>Nginx
     </td>
     <td align="center" width="116">
@@ -59,17 +59,17 @@ If you have a project, some advice, or just want to connect, feel free to reach 
       <br>FastAPI
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=docker" alt="icon" width="65" height="65" />
       <br>Docker
     </td>
   </tr>
   <tr>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=js" alt="icon" width="65" height="65" />
       <br>JavaScript
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=ts" alt="icon" width="65" height="65" />
       <br>TypeScript
     </td>
     <td align="center" width="116">
@@ -81,7 +81,7 @@ If you have a project, some advice, or just want to connect, feel free to reach 
       <br>Express
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=react" alt="icon" width="65" height="65" />
       <br>React
     </td>
     <td align="center" width="116">
@@ -93,21 +93,21 @@ If you have a project, some advice, or just want to connect, feel free to reach 
       <br>NextJS
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=webpack" alt="icon" width="65" height="65" />
       <br>Webpack
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=mysql" alt="icon" width="65" height="65" />
       <br>MySQL
     </td>
   </tr>
   <tr>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=aws" alt="icon" width="65" height="65" />
       <br>AWS
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=github" alt="icon" width="65" height="65" />
       <br>Github
     </td>
     <td align="center" width="116"> 
@@ -145,12 +145,12 @@ If you have a project, some advice, or just want to connect, feel free to reach 
       <br>Webflow
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="icon" width="48" height="48" />
+        <img src="https://skillicons.dev/icons?i=sass" alt="icon" width="48" height="48" />
       <br>Sass
     </td>
     </td>
     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/graphql-icon.svg" width="48" height="48" alt="MySQL" />
+        <img src="https://skillicons.dev/icons?i=graphql" width="48" height="48" alt="MySQL" />
       <br>GraphQL
     </td>
     <td align="center" width="116">
